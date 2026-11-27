@@ -1,0 +1,13 @@
+Lab Reflection:
+
+1. Approach:
+Made two functions, append_entry using "a" mode and display_log using "r" mode. Used os.path.exists to check file before reading.
+
+2. Errors Faced:
+- Error 1: Used "w" mode and old entries got deleted.
+  Fix: Used "a" mode, so new entry adds at the end.
+- Error 2: New entry was joining with last line.
+  Fix: Added entry + "\n" so every entry comes on new line.
+
+3. Output:
+Added one entry, displayed log and it showed all 3 entries. Exit worked fine.

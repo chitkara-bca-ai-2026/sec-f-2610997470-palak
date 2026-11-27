@@ -1,0 +1,15 @@
+Lab Reflection:
+
+1. Approach:
+Made two recursive functions. factorial uses base case n <= 1 and fibonacci uses base case 0 and 1. Used a while True loop for the menu and a for loop to call fibonacci for each index.
+
+2. Errors Faced:
+- Error 1: RecursionError because I forgot the base case in factorial.
+  Fix: Added if n <= 1: return 1 at the start.
+- Error 2: Fibonacci was giving wrong series, it was starting from 1,1,2...
+  Fix: Remembered it is 0-indexed, so fibonacci(0) should return 0 and fibonacci(1) should return 1.
+- Error 3: Negative number for factorial gave infinite recursion.
+  Fix: Added check if n < 0 to show error and continue.
+
+3. Output:
+Tested factorial of 5, output was "[RESULT] Factorial of 5 (5!) = 120". Tested Fibonacci for 8 terms, output was "[0, 1, 1, 2, 3, 5, 8, 13]". Exit worked with goodbye message.

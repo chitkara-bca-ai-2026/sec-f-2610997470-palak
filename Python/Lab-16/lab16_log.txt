@@ -1,0 +1,15 @@
+Lab Reflection:
+
+1. Approach:
+Made separate functions for add, subtract, multiply, divide, modulus and power, and used a while loop for the menu. Used a list called history to store all the results.
+
+2. Errors Faced:
+- Error 1: ZeroDivisionError when I tried dividing by 0, program crashed.
+  Fix: Added if b == 0 check and returned None before dividing.
+- Error 2: Power was not working when I pressed Enter. It was asking for exponent every time.
+  Fix: Checked if input is empty, then called power(base) so it uses default 2.
+- Error 3: Output was showing 30.0 instead of 30.
+  Fix: Made a format_number function to convert 30.0 to 30.
+
+3. Output:
+Tested with 25 + 5, output was "[RESULT] 25 + 5 = 30". Tested divide by 0, it showed error message and did not crash. History also worked.

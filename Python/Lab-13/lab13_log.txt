@@ -1,0 +1,15 @@
+Lab Reflection:
+
+1. Approach:
+Made a list called inventory with 4 items - Notebook, Pen, Eraser, Ruler. Used a while True loop for menu. Used append to add, remove to delete, and sort to arrange items.
+
+2. Errors Faced:
+- Error 1: ValueError when I tried to remove an item that was not in list, program crashed.
+  Fix: Added if item in inventory check before using remove().
+- Error 2: List was printing as ['Notebook', 'Pen'] with brackets.
+  Fix: Used for loop with i + 1 to print items with numbers like 1. Notebook.
+- Error 3: Program was not exiting, it kept looping.
+  Fix: Added break in choice 5 to exit the while True loop.
+
+3. Output:
+Tested View Inventory, it showed 4 items. Added Marker and it showed success message. Sorted inventory, it showed Eraser, Marker, Notebook, Pen, Ruler in order. Removed Pen and it showed success message.

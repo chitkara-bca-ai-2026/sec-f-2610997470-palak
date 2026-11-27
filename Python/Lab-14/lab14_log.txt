@@ -1,0 +1,13 @@
+Lab Reflection:
+
+1. Approach:
+Used list of tuples for books and sets for categories and wishlist. Used sorted() for set output and & - | for gap analysis.
+
+2. Errors Faced:
+- Error 1: Year as int made tuple format mismatch.
+  Fix: Kept year as string.
+- Error 2: Set printed in random order.
+  Fix: Used sorted() before printing.
+
+3. Output:
+Viewed books, added Data Structures book, viewed categories, added Machine Learning to wishlist, ran gap analysis. All worked fine.

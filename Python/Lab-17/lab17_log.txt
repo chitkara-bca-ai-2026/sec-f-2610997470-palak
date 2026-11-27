@@ -1,0 +1,15 @@
+Lab Reflection:
+
+1. Approach:
+Used a dictionary named students where key is Roll No as string and value is another dictionary with name and marks list. Made 3 functions, calculate_result returns total and average, display_student prints one record, add_student checks duplicate then adds.
+
+2. Errors Faced:
+- Error 1: KeyError when searching a roll number that doesn't exist.
+  Fix: Used if roll in students before accessing it.
+- Error 2: Was getting average as integer because I used // instead of /.
+  Fix: Changed to total / len(marks) to get correct decimal.
+- Error 3: Duplicate roll number was overwriting old student.
+  Fix: Added check in add_student to show error if roll already exists.
+
+3. Output:
+Tested Display All, it showed 3 students with total and average. Added new student 104 Neha and it added successfully. Searched 999 and it showed error "No student found".

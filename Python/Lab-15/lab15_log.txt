@@ -1,0 +1,13 @@
+Lab Reflection:
+
+1. Approach:
+Used nested dictionary with roll number as key. Used .get() for search and .pop() for delete.
+
+2. Errors Faced:
+- Error 1: Roll number as int didn't match string keys, search failed.
+  Fix: Kept roll number as string everywhere.
+- Error 2: Search output was not aligned.
+  Fix: Added spaces before : to align it.
+
+3. Output:
+Searched Riya, registered Simran, updated Aman, checked report, deleted Karan. All worked fine.
