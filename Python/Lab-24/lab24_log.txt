@@ -1,0 +1,13 @@
+Lab Reflection:
+
+1. Approach:
+Used csv.reader to read the CSV file and a for loop with if marks > 50 to filter students.
+
+2. Errors Faced:
+- Error 1: Header row Roll_No was also printing like a student record.
+  Fix: Added if row[0] == "Roll_No": continue to skip the header.
+- Error 2: TypeError when comparing marks, because CSV gives marks as string.
+  Fix: Used int(row[3]) to convert marks to integer before comparing.
+
+3. Output:
+Tested with choice 1, 2, 3. Output printed: "Total Records : 6, Qualified Students Count : 4".

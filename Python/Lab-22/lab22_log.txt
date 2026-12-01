@@ -1,0 +1,13 @@
+Lab Reflection:
+
+1. Approach:
+Used a for loop with line numbers and lower() to search keyword case-insensitively and count matches with count().
+
+2. Errors Faced:
+- Error 1: Search was not finding 'ai' when I typed 'AI'.
+  Fix: Used keyword.lower() in line.lower() to make it case-insensitive.
+- Error 2: Infinite loop! Program kept running and didn't stop.
+  Fix: Realized I forgot to write break in the exit option inside the while loop.
+
+3. Output:
+Tested with keyword 'AI'. Output printed: "[FOUND] Total occurrences of 'AI': 3".

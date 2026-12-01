@@ -1,0 +1,13 @@
+Lab Reflection:
+
+1. Approach:
+Used a while loop for the menu and a for loop with readlines() to count lines, words and characters.
+
+2. Errors Faced:
+- Error 1: Infinite loop! Program kept running and didn't stop.
+  Fix: Realized I forgot to write break in the exit option inside the while loop.
+- Error 2: IndentationError: expected an indented block.
+  Fix: Corrected 4-space tab indentation inside the loop body.
+
+3. Output:
+Tested with choice 1, 2, 3. Output printed: "Total Lines : 4, Total Words : 37, Total Characters : 279".

@@ -1,0 +1,13 @@
+Lab Reflection:
+
+1. Approach:
+Used append mode 'a' to store records as name,marks and read mode to split each line by comma and add marks to find total and average.
+
+2. Errors Faced:
+- Error 1: File was getting empty every time I ran display.
+  Fix: Realized I was opening the file in 'w' mode again. Kept 'w' only once at the start and used 'a' for adding.
+- Error 2: Average was coming as integer like 85 instead of 85.00.
+  Fix: Used f"{average:.2f}" to format average to 2 decimal places.
+
+3. Output:
+Tested with Anika, 88. Output printed: "Total Students : 4, Total Marks : 343, Class Average : 85.75".
