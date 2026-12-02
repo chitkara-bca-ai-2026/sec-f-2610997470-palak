@@ -1,17 +1,23 @@
-import os
-
-filename = "./sec-f-2610997470-palak/Python/Lab-19/notes.txt"
-
 def write_notes(filename, content):
-    with open(filename, "w") as file:
-        file.write(content)
-    print(f"[SUCCESS] Notes successfully saved to '{filename}'.")
+    try:
+        with open(filename, "w") as file:
+            file.write(content)
+        print(f"[SUCCESS] Notes successfully saved to '{filename}'.")
+    except FileNotFoundError:
+        print("[ERROR] Folder not found. Check the file path.")
+    except PermissionError:
+        print("[ERROR] Permission denied. Cannot write to file.")
+    except OSError as e:
+        print(f"[ERROR] Could not save notes: {e}")
 
 def read_notes(filename):
-    if not os.path.exists(filename):
+    try:
+        with open(filename, "r") as file:
+            return file.read()
+    except FileNotFoundError:
         return "No notes file exists yet. Please save notes first."
-    with open(filename, "r") as file:
-        return file.read()
+    except OSError as e:
+        return f"[ERROR] Could not read notes: {e}"
 
 while True:
     print("\n========================================")
@@ -26,11 +32,11 @@ while True:
 
     if choice == "1":
         content = input("Enter notes to save: ")
-        write_notes(filename, content)
+        write_notes("notes.txt", content)
 
     elif choice == "2":
         print("\n--- Notes Content (notes.txt) ---")
-        print(read_notes(filename))
+        print(read_notes("notes.txt"))
 
     elif choice == "3":
         print("Thank you for using the Notes Management System. Goodbye!")

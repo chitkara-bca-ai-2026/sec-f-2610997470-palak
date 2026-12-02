@@ -1,24 +1,30 @@
-import os
-
-filename = "./sec-f-2610997470-palak/Python/Lab-20/daily_log.txt"
-
 def append_entry(filename, entry):
-    with open(filename, "a") as file:
-        file.write(entry + "\n")
-    print(f"[SUCCESS] New entry logged to '{filename}'.")
+    try:
+        with open(filename, "a") as file:
+            file.write(entry + "\n")
+        print(f"[SUCCESS] New entry logged to '{filename}'.")
+    except FileNotFoundError:
+        print("[ERROR] Folder not found. Check the file path.")
+    except PermissionError:
+        print("[ERROR] Permission denied. Cannot write to file.")
+    except OSError as e:
+        print(f"[ERROR] Could not save entry: {e}")
 
 def display_log(filename):
-    if not os.path.exists(filename):
-        return "No log file exists yet. Please add an entry first."
-    with open(filename, "r") as file:
-        lines = file.read().splitlines()
+    try:
+        with open(filename, "r") as file:
+            lines = file.read().splitlines()
 
-    print("\n=============== DAILY LOG BOOK ===============")
-    for i, line in enumerate(lines, 1):
-        print(f"[{i:02d}] {line}")
-    print(f"\nTotal Logged Entries: {len(lines)}")
-    print("=============================================")
-    return ""
+        print("\n=============== DAILY LOG BOOK ===============")
+        for i, line in enumerate(lines, 1):
+            print(f"[{i:02d}] {line}")
+        print(f"\nTotal Logged Entries: {len(lines)}")
+        print("=============================================")
+        return ""
+    except FileNotFoundError:
+        return "No log file exists yet. Please add an entry first."
+    except OSError as e:
+        return f"[ERROR] Could not read log: {e}"
 
 while True:
     print("\n========================================")
@@ -33,10 +39,10 @@ while True:
 
     if choice == "1":
         entry = input("Enter log entry: ")
-        append_entry(filename, entry)
+        append_entry("daily_log.txt", entry)
 
     elif choice == "2":
-        print(display_log(filename))
+        print(display_log("daily_log.txt"))
 
     elif choice == "3":
         print("Thank you for using the Daily Log Book. Goodbye!")

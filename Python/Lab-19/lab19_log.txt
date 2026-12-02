@@ -1,15 +1,13 @@
 Lab Reflection:
 
 1. Approach:
-Made two functions, write_notes to save notes using "w" mode and read_notes to read using "r" mode. Used os.path.exists to check if file is there before reading.
+Used with open() with "w" to save notes and "r" to read them. Used try/except to handle errors.
 
-2. Errors Faced:
-- Error 1: FileNotFoundError when I tried to view notes before saving any.
-  Fix: Added os.path.exists check and returned a message instead.
-- Error 2: File was not closing and content was not saving properly.
-  Fix: Used with open(...) so file closes automatically.
-- Error 3: Forgot to pass filename to functions and used a fixed name inside.
-  Fix: Passed filename as parameter like write_notes(filename, content).
+2. Errors Faced / Teacher Feedback Fixed:
+- Error 1: Hardcoded path "./sec-f-2610997470-palak/Python/Lab-19/notes.txt" only worked on my laptop.
+  Fix: Changed to relative path "notes.txt" so it works on any system / GitHub.
+- Error 2: No try/except handling - program crashed if file was missing.
+  Fix: Added try/except FileNotFoundError, PermissionError and OSError in both write_notes() and read_notes(). Used with open() so file closes automatically.
 
 3. Output:
-Tested Write Notes with "Unit 5 covers file handling: open, read, write, and close modes." It showed "[SUCCESS] Notes successfully saved to 'notes.txt'." Tested View Notes, it showed the same content. Exit worked with goodbye message.
+Tested with option 1 then 2. Output printed: "[SUCCESS] Notes successfully saved to 'notes.txt'." and then displayed the saved notes correctly.

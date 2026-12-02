@@ -1,13 +1,14 @@
 Lab Reflection:
 
 1. Approach:
-Made two functions, append_entry using "a" mode and display_log using "r" mode. Used os.path.exists to check file before reading.
+Used open() with "a" to append new entries without overwriting old ones, and "r" to read them. Used splitlines() and enumerate() to show numbered entries.
 
-2. Errors Faced:
-- Error 1: Used "w" mode and old entries got deleted.
-  Fix: Used "a" mode, so new entry adds at the end.
-- Error 2: New entry was joining with last line.
-  Fix: Added entry + "\n" so every entry comes on new line.
+2. Errors Faced / Teacher Feedback Fixed:
+- Error 1: Hardcoded path "./sec-f-2610997470-palak/Python/Lab-20/daily_log.txt" only worked on my laptop.
+  Fix: Changed to relative path "daily_log.txt" so it works on any system / GitHub.
+- Error 2: No try/except handling - program crashed if file was missing.
+  Fix: Added try/except FileNotFoundError, PermissionError and OSError in both append_entry() and display_log(). Used with open() so file closes automatically.
 
 3. Output:
-Added one entry, displayed log and it showed all 3 entries. Exit worked fine.
+Tested with option 1 then 2. Output printed: "[SUCCESS] New entry logged to 'daily_log.txt'." and then displayed the log with numbered entries and Total Logged Entries count.
+
