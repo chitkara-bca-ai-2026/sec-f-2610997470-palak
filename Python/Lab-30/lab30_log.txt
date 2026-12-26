@@ -1,0 +1,14 @@
+Lab Reflection:
+
+1. Approach:
+Loaded campus_sales.csv using pd.read_csv() and printed dataset. Then used mean(), max(), min() for Units_Sold and Revenue, and used idxmax(), idxmin() with loc[] to show highest and lowest record.
+
+2. Errors Faced:
+- Error 1: Typed column name 'revenue' in small letters and KeyError came.
+  Fix: Typed 'Revenue' exactly same as in csv file.
+
+- Error 2: Mean was coming long decimal, not like sample output.
+  Fix: Used format(..., ".2f") to show 2 decimal places.
+
+3. Output:
+Tested with column Revenue. Mean 43750.00, highest Apr Delhi 61000 and lowest Jan Pune 30000 came.

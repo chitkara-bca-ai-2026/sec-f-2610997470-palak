@@ -1,0 +1,13 @@
+Lab Reflection:
+
+1. Approach:
+Created a 1D array of 16 pixel values and used reshape(4, 4) to make the image. Used indexing, slicing with [:, col], copy() for safe cropping, and reshape / .T / flatten() for orientation.
+
+2. Errors Faced:
+- Error 1: Modifying the crop was also changing the original image.
+  Fix: Used .copy() when slicing the 2x2 region, so the crop became an independent copy.
+- Error 2: IndexError when entering row or column outside 0-3.
+  Fix: Added if check row >= 0 and row <= 3 and col >= 0 and col <= 3 before accessing the pixel.
+
+3. Output:
+Tested with row 1, column 2, column 1, brightness 25. Output printed: "Pixel at (1, 2) = 70", "Column 1 pixels: [20 60 100 140]", "Brightened Crop: [[35 45] [75 85]]" and "Flattened Shape : (16,)".

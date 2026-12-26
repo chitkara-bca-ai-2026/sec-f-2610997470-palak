@@ -1,0 +1,14 @@
+Lab Reflection:
+
+1. Approach:
+Loaded sales_data.csv using pd.read_csv() and printed table, shape and head(). Then took min amount input and filtered Amount >= min_amt, and last filtered by city and amount both using &.
+
+2. Errors Faced:
+- Error 1: FileNotFoundError came for sales_data.csv.
+  Fix: Kept csv file in same folder as solution.py.
+
+- Error 2: Used 'and' for combined condition and error came.
+  Fix: Used & with brackets around both conditions.
+
+3. Output:
+Tested with amount 1500 and city Delhi. Output showed 5 records first, then 2 records for Delhi.

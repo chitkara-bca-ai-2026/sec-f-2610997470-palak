@@ -1,0 +1,14 @@
+Lab Reflection:
+
+1. Approach:
+Made a dictionary of employees and converted it to DataFrame using pd.DataFrame(). Then used shape, head(3), mean(), max(), min(), added Bonus column and filtered by department input.
+
+2. Errors Faced:
+- Error 1: Extra index 0, 1, 2 was showing in table, sample output didn't have it.
+  Fix: Used to_string(index=False) while printing.
+
+- Error 2: Typed department 'it' in small letters and no rows came.
+  Fix: Typed 'IT' in capital letters, filtering is case-sensitive.
+
+3. Output:
+Tested with input IT. Output printed Aman and Karan with Bonus, average salary 52600.00.

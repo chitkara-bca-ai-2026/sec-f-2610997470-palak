@@ -1,0 +1,13 @@
+Lab Reflection:
+
+1. Approach:
+Stored the values in a list, converted it to a NumPy array, then used np.sum(), np.mean(), np.min(), np.max(), np.var() and np.std() for statistics. Used boolean indexing data[data > mean] to filter above-average values.
+
+2. Errors Faced:
+- Error 1: ModuleNotFoundError: No module named 'numpy'.
+  Fix: Installed NumPy using pip install numpy in the terminal.
+- Error 2: Values were printing with many decimals like 14.14213562.
+  Fix: Used :.2f formatting to round all measures to 2 decimal places.
+
+3. Output:
+Tested with values 60, 70, 80, 90, 100. Output printed: "Sum : 400.00", "Mean : 80.00", "Variance : 200.00", "Std Deviation : 14.14", "High variation (values are widely spread out)", "Above-Mean Values : [90. 100.]" and "Count Above Mean : 2".

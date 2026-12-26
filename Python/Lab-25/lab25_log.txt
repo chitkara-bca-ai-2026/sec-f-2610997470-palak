@@ -1,0 +1,13 @@
+Lab Reflection:
+
+1. Approach:
+Used a list to collect readings, converted it to a NumPy array with np.array() and used np.zeros() for baseline. Used vectorized operations readings + offset and readings * multiplier to adjust the data.
+
+2. Errors Faced:
+- Error 1: ModuleNotFoundError: No module named 'numpy'.
+  Fix: Installed NumPy using pip install numpy in the terminal.
+- Error 2: Array was showing as integers instead of decimals.
+  Fix: Used float(input()) instead of int(input()) so readings became float64.
+
+3. Output:
+Tested with readings 22.5, 24.0, 25.5, 28.0, offset 2.0, multiplier 1.5. Output printed: "After adding 2.0 : [24.5 26. 27.5 30.]" and "After multiplying by 1.5: [33.75 36. 38.25 42.]".
